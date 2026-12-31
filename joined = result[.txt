@@ -1,0 +1,3 @@
+joined = result[
+    result["offer_id"].notna() & result["joined_on"].notna()
+]["student_id"].nunique()

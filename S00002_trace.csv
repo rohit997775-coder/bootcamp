@@ -1,0 +1,27 @@
+application_id,student_id,drive_id,applied_on,shortlisted_on,interviewed_on,recruiter,role_title,drive_date,offer_id,issued_on,decision,joined_on
+11,S00002,83,2022-03-20,2022-04-01,2022-04-04,IndigoPeak Labs,Embedded Systems Engineer,2022-04-04,,,,
+12,S00002,98,2022-05-03,2022-05-16,2022-05-19,LimePeak Labs,Cloud Support Associate,2022-05-19,,,,
+7,S00002,45,2021-12-03,2021-12-08,2021-12-11,CedarArc Labs,Java Developer,2021-12-11,3.0,14-12-2021,Declined,
+7,S00002,45,2021-12-03,2021-12-08,2021-12-11,CedarArc Labs,Java Developer,2021-12-11,3.0,14-12-2021,Declined,
+10,S00002,78,2022-03-06,2022-03-17,2022-03-20,CedarPeak Labs,Data Analyst,2022-03-20,,,,
+3,S00002,4,2021-08-03,2021-08-07,2021-08-10,LimeLeaf Labs,Cloud Support Associate,2021-08-10,1.0,17-08-2021,Accepted,11-08-2022
+3,S00002,4,2021-08-03,2021-08-07,2021-08-10,LimeLeaf Labs,Cloud Support Associate,2021-08-10,1.0,17-08-2021,Accepted,11-08-2022
+11,S00002,83,2022-03-20,2022-04-01,2022-04-04,IndigoPeak Labs,Embedded Systems Engineer,2022-04-04,,,,
+8,S00002,47,2021-12-03,2021-12-14,2021-12-17,AmberRiver Labs,Graduate Engineer Trainee,2021-12-17,,,,
+9,S00002,59,2022-01-14,2022-01-19,,CobaltLeaf Labs,Business Analyst,2022-01-22,,,,
+4,S00002,5,2021-07-29,2021-08-10,2021-08-13,CedarArc Labs,Python Developer,2021-08-13,2.0,23-08-2021,Declined,
+4,S00002,5,2021-07-29,2021-08-10,2021-08-13,CedarArc Labs,Python Developer,2021-08-13,2.0,23-08-2021,Declined,
+6,S00002,22,2021-09-24,2021-09-30,2021-10-03,IndigoRiver Labs,Business Analyst,2021-10-03,,,,
+12,S00002,98,2022-05-03,2022-05-16,2022-05-19,LimePeak Labs,Cloud Support Associate,2022-05-19,,,,
+5,S00002,17,2021-09-02,2021-09-15,2021-09-18,CedarRiver Labs,QA Engineer,2021-09-18,,,,
+8,S00002,47,2021-12-03,2021-12-14,2021-12-17,AmberRiver Labs,Graduate Engineer Trainee,2021-12-17,,,,
+4,S00002,5,2021-07-29,2021-08-10,2021-08-13,CedarArc Labs,Python Developer,2021-08-13,2.0,23-08-2021,Declined,
+4,S00002,5,2021-07-29,2021-08-10,2021-08-13,CedarArc Labs,Python Developer,2021-08-13,2.0,23-08-2021,Declined,
+3,S00002,4,2021-08-03,2021-08-07,2021-08-10,LimeLeaf Labs,Cloud Support Associate,2021-08-10,1.0,17-08-2021,Accepted,11-08-2022
+3,S00002,4,2021-08-03,2021-08-07,2021-08-10,LimeLeaf Labs,Cloud Support Associate,2021-08-10,1.0,17-08-2021,Accepted,11-08-2022
+9,S00002,59,2022-01-14,2022-01-19,,CobaltLeaf Labs,Business Analyst,2022-01-22,,,,
+5,S00002,17,2021-09-02,2021-09-15,2021-09-18,CedarRiver Labs,QA Engineer,2021-09-18,,,,
+6,S00002,22,2021-09-24,2021-09-30,2021-10-03,IndigoRiver Labs,Business Analyst,2021-10-03,,,,
+7,S00002,45,2021-12-03,2021-12-08,2021-12-11,CedarArc Labs,Java Developer,2021-12-11,3.0,14-12-2021,Declined,
+7,S00002,45,2021-12-03,2021-12-08,2021-12-11,CedarArc Labs,Java Developer,2021-12-11,3.0,14-12-2021,Declined,
+10,S00002,78,2022-03-06,2022-03-17,2022-03-20,CedarPeak Labs,Data Analyst,2022-03-20,,,,
